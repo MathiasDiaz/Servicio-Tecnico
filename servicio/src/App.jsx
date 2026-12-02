@@ -45,7 +45,7 @@ function PantallaPrincipal() {
             <aside className="side">
                 <div className="brand">
                     <span className="brand-mark">ST</span>
-                    Taller Central
+                    Servicio Técnico
                 </div>
 
                 <p style={{ padding: '10px', fontSize: '13px', color: '#888' }}>
